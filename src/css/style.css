@@ -1,0 +1,26 @@
+:root {
+    /* CORES PRINCIPAIS */
+    --cor-primaria: #1A6B3A;      /* verde escuro — natureza e sustentabilidade */
+    --cor-secundaria:  #0D1B2A;   /* azul escuro espacial — fundo dark */
+    --cor-destaque:    #4CAF82;   /* verde claro — botoes e destaques */
+    --cor-alerta:      #FF6B35;   /* laranja — alertas e urgencia */
+    --cor-texto:       #E8F4E8;   /* branco esverdeado — texto sobre fundo escuro */
+    --cor-texto-dark:  #1A1A2E;   /* texto sobre fundo claro */
+    --cor-fundo:       #0D1B2A;   /* fundo geral da pagina */
+    --cor-card:        #152D1E;   /* fundo dos cards */
+    --cor-borda:       #2E8B57;   /* bordas e separadores */
+
+    /* Tipografia */
+    --fonte-titulo:    'Orbitron', sans-serif;   /* Google Fonts — futurista */
+    --fonte-corpo:     'Inter', sans-serif;      /* Google Fonts — legivel */
+
+    /* Espaçamentos */
+    --espacamento-sm:  0.5rem;
+    --espacamento-md:  1rem;
+    --espacamento-lg:  2rem;
+    --espacamento-xl:  4rem;
+
+    /* Border radius */
+    --raio-card:       12px;
+    --raio-btn:        6px;
+}
