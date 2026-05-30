@@ -24,3 +24,67 @@
     --raio-card:       12px;
     --raio-btn:        6px;
 }
+
+/* RESET CSS */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--fonte-corpo);
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--espacamento-md) var(--espacamento-lg);
+  background-color: var(--cor-secundaria);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-links {
+  display: flex;
+  gap: var(--espacamento-md);
+}
+
+.nav-links a {
+  color: var(--cor-texto);
+  font-size: 0.9rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: var(--raio-btn);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* PSEUDO-CLASSE :hover */
+.nav-links a:hover {
+  background-color: var(--cor-primaria);
+  color: white;
+}
