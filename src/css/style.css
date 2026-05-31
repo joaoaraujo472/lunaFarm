@@ -24,3 +24,121 @@
     --raio-card:       12px;
     --raio-btn:        6px;
 }
+
+/* RESET CSS */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--fonte-corpo);
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--espacamento-md) var(--espacamento-lg);
+  background-color: var(--cor-secundaria);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-links {
+  display: flex;
+  gap: var(--espacamento-md);
+}
+
+.nav-links a {
+  color: var(--cor-texto);
+  font-size: 0.9rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: var(--raio-btn);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* PSEUDO-CLASSE :hover */
+.nav-links a:hover {
+  background-color: var(--cor-primaria);
+  color: white;
+}
+
+.logo {
+    height: 100%;
+    width: 100px;
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--cor-secundaria), #1a2a1a);
+  text-align: center;
+}
+
+.hero-conteudo {
+  animation: fadeIn 1.2s ease-in;
+}
+
+/* ANIMAÇÃO @keyframes */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero h1 {
+  font-family: var(--fonte-titulo);
+  font-size: 4rem;
+  color: var(--cor-destaque);
+  margin-bottom: var(--espacamento-md);
+}
+
+.btn-hero {
+  display: inline-block;
+  margin-top: var(--espacamento-md);
+  padding: 0.8rem 2rem;
+  background-color: var(--cor-primaria);
+  color: white;
+  border-radius: var(--raio-btn);
+  font-weight: 600;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-hero:hover {
+  background-color: var(--cor-destaque);
+  transform: translateY(-2px);
+}
